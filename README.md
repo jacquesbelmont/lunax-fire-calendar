@@ -1,4 +1,12 @@
-# LUNAX Fire Calendar
+# LUNAX Fire Calendar | Geospatial Fire Activity Analytics
+
+![Python](https://img.shields.io/badge/Python-geospatial%20pipeline-3776AB?logo=python&logoColor=white) ![NASA FIRMS](https://img.shields.io/badge/Data-NASA%20FIRMS-555555) ![License](https://img.shields.io/badge/License-Apache%202.0-238636)
+
+**Satellite hotspot harmonization, historical fire activity visualization and experimental seasonal outlooks.**
+
+[Explore the published web app](https://jacquesbelmont.github.io/lunax-fire-calendar/) · [Data sources](SOURCES.md) · [Method decisions](method/DECISIONS.md) · [AI-use disclosure](AI_USE.md)
+
+This is a team project. Forecasts and hindcast comparisons are experimental; hotspot counts are detections, not direct measurements of burned area or a guaranteed fire forecast.
 
 NASA Space Apps Challenge 2026 — "Harmonization of MODIS and VIIRS Hot Spots" — team LUNAX.
 A web app showing a monthly burning-activity calendar built on a harmonized NASA FIRMS MODIS + VIIRS hotspot series.
